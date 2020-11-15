@@ -1,6 +1,23 @@
 <h1 align="center"><code>.textart</code></h1>
 <p align="center">Pure POSIX shell script that print out textart</p>
 
+## About
+`.textart` is a [pure POSIX shell script](https://github.com/dylanaraps/pure-sh-bible) that print out textart.
+
+## Contents
+- [About](#about)
+- [Contents](#contents)
+- [Conditions](#conditions)
+- [Template](#template)
+- [Colors and styles](#colors-and-styles)
+  - [SGR parameters](#sgr-parameters)
+- [Resources](#resources)
+- [Credits](#credits)
+
+## Conditions
+
+## Template
+
 ## Colors and styles
 Here is how to set colors and styles in pure POSIX shell:
 
@@ -15,6 +32,8 @@ Here is how to set colors and styles in pure POSIX shell:
 │   └─ "[": Define a sequence (many charaters in a code)
 └─ "\033": Escape charater (ESC)
 ```
+
+###### NOTE: Escape charater must be "\033"
 
 ### SGR parameters
 From [Wikipedia](https://en.wikipedia.org/wiki/ANSI_escape_code#SGR_parameters), the free encyclopedia:
@@ -71,4 +90,11 @@ Set text styles:
 |`8`|Hidden text|
 |`9`|Strike-through text|
 
+## Resources
+[Here](https://github.com/NNBnh/textart-collections#resources)
+
 ## Credits
+Special thanks to:
+- [Pure sh bible](https://github.com/dylanaraps/pure-sh-bible#escape-sequences) by [Dylan](https://github.com/dylanaraps)
+- [ASCII Cheat sheet](https://twitter.com/leonardodna/status/1268305942334115842) by [Leonardo](https://twitter.com/leonardodna)
+- [ANSI escape code](https://en.wikipedia.org/wiki/ANSI_escape_code#SGR_parameters) from [Wikipedia](https://en.wikipedia.org)
