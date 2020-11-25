@@ -15,8 +15,64 @@
 - [Credits](#credits)
 
 ## Conditions
+A `textart` file have to follows those rules and conditions:
+- The file has to be a shell script (`sh`) begin with `#!bin/sh` and executable (by `chmod +x <file>`)
+- File has to exit at the end with `exit 0`
+- The file have to output with `printf` and output everything at once
+
+For `printf`:
+- The escape charater has to be `\033` and not `\e`
+- The texts color and styles have to be reset (with `\033[0m`) at the end of line
+- Inside `printf` mustn't have redundant newline:
+
+> Bad:
+>
+> ```sh
+> printf "
+> First line
+> Middle line
+> Last line
+> "
+> ```
+>
+> Good:
+>
+> ```sh
+> printf "First line
+> Middle line
+> Last line"
+> ```
+
+  - Colors and styles has to be set right before the charater:
+
+> Bad:
+>
+> ```sh
+> printf "\033[33m  \X
+> \033[33m XXX
+> \033[33mXXXXX"
+> ```
+>
+> Good:
+>
+> ```sh
+> printf "  \033[33m\X
+>  \033[33mXXX
+> \033[33mXXXXX"
+> ```
 
 ## Template
+
+```sh
+#!bin/sh
+
+
+# Start
+printf "
+"
+
+exit 0
+```
 
 ## Colors and styles
 Here is how to set colors and styles in pure POSIX shell:
