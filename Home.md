@@ -22,7 +22,7 @@ A `textart` file have to follows those rules and conditions:
 
 For `printf`:
 - The escape charater has to be `\033` and not `\e`
-- The texts color and styles have to be reset (with `\033[0m`) at the end of line
+- The texts color and styles have to be reset (with `\033[0m`) at the end of each line
 - Inside `printf` mustn't have redundant newline:
 
 > Bad:
@@ -41,24 +41,6 @@ For `printf`:
 > printf "First line
 > Middle line
 > Last line"
-> ```
-
-  - Colors and styles has to be set right before the charater:
-
-> Bad:
->
-> ```sh
-> printf "\033[33m  \X
-> \033[33m XXX
-> \033[33mXXXXX"
-> ```
->
-> Good:
->
-> ```sh
-> printf "  \033[33m\X
->  \033[33mXXX
-> \033[33mXXXXX"
 > ```
 
 ## Template
