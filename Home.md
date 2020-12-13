@@ -43,6 +43,24 @@ For `printf`:
 > Last line"
 > ```
 
+- Inside `printf` mustn't have redundant padding space at the beginning of line:
+
+> Bad:
+>
+> ```sh
+> printf "    First line
+>     Middle line
+>     Last line"
+> ```
+>
+> Good:
+>
+> ```sh
+> printf "First line
+> Middle line
+> Last line"
+> ```
+
 ## Template
 
 ```sh
