@@ -24,42 +24,39 @@ For `printf`:
 - The escape charater has to be `\033` and not `\e`
 - The texts color and styles have to be reset (with `\033[0m`) at the end of each line
 - Inside `printf` mustn't have redundant newline:
-
-> Bad:
->
-> ```sh
-> printf "
-> First line
-> Middle line
-> Last line
-> "
-> ```
->
-> Good:
->
-> ```sh
-> printf "First line
-> Middle line
-> Last line"
-> ```
-
+  > Bad:
+  >
+  > ```sh
+  > printf "
+  > First line
+  > Middle line
+  > Last line
+  > "
+  > ```
+  >
+  > Good:
+  >
+  > ```sh
+  > printf "First line
+  > Middle line
+  > Last line"
+  > ```
 - Inside `printf` mustn't have redundant padding space at the beginning of line:
-
-> Bad:
->
-> ```sh
-> printf "    First line
->     Middle line
->     Last line"
-> ```
->
-> Good:
->
-> ```sh
-> printf "First line
-> Middle line
-> Last line"
-> ```
+  > Bad:
+  >
+  > ```sh
+  > printf "    First line
+  >     Middle line
+  >     Last line"
+  > ```
+  >
+  > Good:
+  >
+  > ```sh
+  > printf "First line
+  > Middle line
+  > Last line"
+  > ```
 
 ## Template
 
