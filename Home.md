@@ -1,5 +1,5 @@
 > # Do not use this format!
-> ## Use [`.ani`](https://en.wikipedia.org/wiki/ANSI_art) instead.
+> ## Use [`.ans` or `.ansi`](https://en.wikipedia.org/wiki/ANSI_art) instead.
 
 > *The [terminal text attributes tutorial](#terminal-text-attributes) is still useful if you looking for it.*
 
