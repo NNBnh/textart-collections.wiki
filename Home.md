@@ -1,3 +1,8 @@
+> # Do not use this format!
+> ## Use [`.ani`](https://en.wikipedia.org/wiki/ANSI_art) instead.
+
+> *The [terminal text attributes tutorial](#terminal-text-attributes) is still useful if you looking for it.*
+
 <h1 align="center"><code>.textart</code></h1>
 <p align="center">Pure POSIX shell script that print out textart</p>
 
@@ -71,10 +76,11 @@ printf "
 exit 0
 ```
 
-## Colors and styles
+## Terminal text attributes
+
 Here is how to set colors and styles in pure POSIX shell:
 
-```
+```console
             ┌ ";": separator
             ├───────┐
             │       │
@@ -83,15 +89,29 @@ Here is how to set colors and styles in pure POSIX shell:
 │   │   ├───────┴───────┘   └─ "m": SGR code to exit
 │   │   └─ SGR parameters (you can have more than one parameter)
 │   └─ "[": Define a sequence (many charaters in a code)
-└─ "\033": Escape charater (ESC)
+└─ "\033": Control Sequence Introducer (CSI)
 ```
 
-###### NOTE: Escape charater must be "\033"
+> *NOTE: Control Sequence Introducer should be `\033`.*
 
 ### SGR parameters
 From [Wikipedia](https://en.wikipedia.org/wiki/ANSI_escape_code#SGR_parameters), the free encyclopedia:
 
 > SGR (Select Graphic Rendition) sets display attributes. Several attributes can be set in the same sequence, separated by semicolons. Each display attribute remains in effect until a following occurrence of SGR resets it
+
+Set text colors:
+
+|Code|Value|Description|
+|-|-|-|
+|`38;5;<NUM>`|`0-255`|Set text foreground color to 256 color|
+|`48;5;<NUM>`|`0-255`|Set text background color to 256 color|
+|`38;2;<R>;<G>;<B>`|`R`, `G`, `B`| Set text foreground color to RGB color|
+|`48;2;<R>;<G>;<B>`|`R`, `G`, `B`| Set text background color to RGB color|
+
+<details>
+  <summary>4bit color (unrecommend)</summary>
+
+> *Just use `\033[m38;5;` (`0-15`) and `\033[m48;5;` (`0-15`) instead.*
 
 Set text foreground color to 4bit color:
 
@@ -119,14 +139,7 @@ Set text background color to 4bit color:
 |Cyan|`46`|`106`|
 |White|`47`|`107`|
 
-Set text colors (advance):
-
-|Code|Value|Description|
-|-|-|-|
-|`38;5;<NUM>`|`0-255`|Set text foreground color to 256 color|
-|`48;5;<NUM>`|`0-255`|Set text background color to 256 color|
-|`38;2;<R>;<G>;<B>`|`R`, `G`, `B`| Set text foreground color to RGB color|
-|`48;2;<R>;<G>;<B>`|`R`, `G`, `B`| Set text background color to RGB color|
+</details>
 
 Set text styles:
 
@@ -143,8 +156,7 @@ Set text styles:
 |`8`|Hidden text|
 |`9`|Strike-through text|
 
-## Resources
-[Here](https://github.com/NNBnh/textart-collections#resources)
+> Learn more SGR parameters [here](https://en.wikipedia.org/wiki/ANSI_escape_code#SGR_(Select_Graphic_Rendition)_parameters).
 
 ## Credits
 Special thanks to:
