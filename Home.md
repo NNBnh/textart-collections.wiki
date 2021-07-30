@@ -95,7 +95,7 @@ Here is how to set colors and styles in pure POSIX shell:
 > *NOTE: Control Sequence Introducer should be `\033`.*
 
 ### SGR parameters
-From [Wikipedia](https://en.wikipedia.org/wiki/ANSI_escape_code#SGR_parameters), the free encyclopedia:
+From [Wikipedia](https://en.wikipedia.org/wiki/ANSI_escape_code#SGR_(Select_Graphic_Rendition)_parameters), the free encyclopedia:
 
 > SGR (Select Graphic Rendition) sets display attributes. Several attributes can be set in the same sequence, separated by semicolons. Each display attribute remains in effect until a following occurrence of SGR resets it
 
